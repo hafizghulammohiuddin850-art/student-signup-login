@@ -1,0 +1,234 @@
+/* ===== Colors (sirf yahan se badlo, poori site badal jayegi) ===== */
+:root {
+    --primary: #4f46e5;
+    --primary-dark: #3730a3;
+    --bg-1: #eef2ff;
+    --bg-2: #e0e7ff;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #d1d5db;
+    --radius: 12px;
+}
+
+/* ===== Base ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: var(--text);
+    background: linear-gradient(135deg, var(--bg-1), var(--bg-2));
+}
+
+/* ===== Card (login, signup, forgot, welcome) ===== */
+.login-container,
+.signup-container,
+.welcome-container {
+    width: 100%;
+    max-width: 420px;
+    background: var(--card);
+    padding: 32px 28px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(79, 70, 229, 0.15);
+}
+
+.signup-container {
+    max-width: 480px;
+}
+
+/* ===== Headings ===== */
+.head,
+.head-1 {
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 1.8rem;
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+}
+
+.para-1,
+.login-container>p {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+/* ===== Form ===== */
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    margin-top: 10px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px 12px;
+    font-size: 0.95rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #fff;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.18);
+}
+
+input[type="file"] {
+    padding: 8px;
+    background: #f9fafb;
+}
+
+#imageView {
+    display: block;
+    margin: 12px auto 0;
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border: 3px solid var(--primary);
+}
+
+/* ===== Buttons ===== */
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    background: var(--primary);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background: var(--primary-dark);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    background: #a5b4fc;
+    cursor: not-allowed;
+}
+
+/* ===== Google section (class ka naam aap ke HTML jaisa) ===== */
+.signup-countainer {
+    margin-top: 18px;
+    text-align: center;
+}
+
+.signup-countainer p {
+    color: var(--muted);
+    margin-bottom: 4px;
+}
+
+#google {
+    margin-top: 6px;
+    color: var(--text);
+    background: #fff;
+    border: 1px solid var(--border);
+}
+
+#google:hover {
+    background: #f3f4f6;
+}
+
+/* ===== Links ===== */
+a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.signup-countainer a {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 0.9rem;
+}
+
+.signup-form p {
+    margin-top: 16px;
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.login-container>p:last-of-type {
+    margin: 18px 0 0;
+}
+
+/* ===== Welcome page ===== */
+.welcome-container {
+    text-align: center;
+}
+
+.welcome-container #userImage {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--primary);
+    margin-bottom: 14px;
+}
+
+.welcome-container h1 {
+    color: var(--primary-dark);
+    margin-bottom: 6px;
+}
+
+.welcome-container p {
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+.welcome-container #userCourse {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.welcome-container #logout {
+    background: #ef4444;
+}
+
+.welcome-container #logout:hover {
+    background: #b91c1c;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+
+    .login-container,
+    .signup-container,
+    .welcome-container {
+        padding: 24px 18px;
+    }
+}
